@@ -1,0 +1,340 @@
+[
+  {
+    "original": "art/bell.wav",
+    "before": 768044,
+    "path": "assets/bell.mp3",
+    "after": 65244
+  },
+  {
+    "original": "art/drum.png",
+    "before": 2287210,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.27,
+    "path": "assets/drum.png",
+    "after": 1531158
+  },
+  {
+    "original": "art/firecracker.png",
+    "before": 1873531,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.35,
+    "path": "assets/firecracker.png",
+    "after": 1244012
+  },
+  {
+    "original": "art/hawthorn.png",
+    "before": 1846696,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.44,
+    "path": "assets/hawthorn.png",
+    "after": 1232183
+  },
+  {
+    "original": "art/kite.png",
+    "before": 2399054,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.32,
+    "path": "assets/kite.png",
+    "after": 1642270
+  },
+  {
+    "original": "art/opera.png",
+    "before": 2116215,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.39,
+    "path": "assets/opera.png",
+    "after": 1440863
+  },
+  {
+    "original": "art/paper.png",
+    "before": 2527588,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.12,
+    "path": "assets/paper.png",
+    "after": 1617915
+  },
+  {
+    "original": "art/plum.png",
+    "before": 1995545,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.6,
+    "path": "assets/plum.png",
+    "after": 1353001
+  },
+  {
+    "original": "art/snip.wav",
+    "before": 460844,
+    "path": "assets/snip.mp3",
+    "after": 39331
+  },
+  {
+    "original": "art/tangyuan.png",
+    "before": 1970876,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.41,
+    "path": "assets/tangyuan.png",
+    "after": 1279678
+  },
+  {
+    "original": "art/time.png",
+    "before": 2399620,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.3,
+    "path": "assets/time.png",
+    "after": 1607547
+  },
+  {
+    "original": "art/yuanbao.png",
+    "before": 1991879,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.17,
+    "path": "assets/yuanbao.png",
+    "after": 1304672
+  },
+  {
+    "original": "assets/album.png",
+    "before": 2681971,
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "psnr_db": 45.49,
+    "path": "assets/album.png",
+    "after": 1428893
+  },
+  {
+    "original": "assets/aries.png",
+    "before": 2111024,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 50.12,
+    "path": "assets/aries.png",
+    "after": 1512782
+  },
+  {
+    "original": "assets/dragon.png",
+    "before": 1995363,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 50.91,
+    "path": "assets/dragon.png",
+    "after": 1480237
+  },
+  {
+    "original": "assets/dragonsea.png",
+    "before": 2508003,
+    "dimensions": [
+      941,
+      1672
+    ],
+    "psnr_db": 37.76,
+    "path": "assets/dragonsea.jpg",
+    "after": 702257
+  },
+  {
+    "original": "assets/fair.mp3",
+    "before": 481219,
+    "path": "assets/fair.mp3",
+    "after": 481219
+  },
+  {
+    "original": "assets/fair.png",
+    "before": 2149598,
+    "dimensions": [
+      941,
+      1672
+    ],
+    "psnr_db": 41.74,
+    "path": "assets/fair.jpg",
+    "after": 444798
+  },
+  {
+    "original": "assets/fortune.png",
+    "before": 1835805,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 50.05,
+    "path": "assets/fortune.png",
+    "after": 1288310
+  },
+  {
+    "original": "assets/front.png",
+    "before": 1097675,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 51.5,
+    "path": "assets/front.png",
+    "after": 697604
+  },
+  {
+    "original": "assets/galaxy.png",
+    "before": 1674945,
+    "dimensions": [
+      941,
+      1672
+    ],
+    "psnr_db": 44.23,
+    "path": "assets/galaxy.jpg",
+    "after": 235657
+  },
+  {
+    "original": "assets/koi.png",
+    "before": 2026523,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 49.74,
+    "path": "assets/koi.png",
+    "after": 1427663
+  },
+  {
+    "original": "assets/lamb.png",
+    "before": 1495123,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 50.73,
+    "path": "assets/lamb.png",
+    "after": 991248
+  },
+  {
+    "original": "assets/lantern.png",
+    "before": 2065712,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 48.2,
+    "path": "assets/lantern.png",
+    "after": 1384677
+  },
+  {
+    "original": "assets/lion.png",
+    "before": 1984479,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 50.54,
+    "path": "assets/lion.png",
+    "after": 1389342
+  },
+  {
+    "original": "assets/pinkpose.png",
+    "before": 2001809,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "psnr_db": 50.14,
+    "path": "assets/pinkpose.png",
+    "after": 935229
+  },
+  {
+    "original": "assets/pinkrun.png",
+    "before": 1103992,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "psnr_db": 51.47,
+    "path": "assets/pinkrun.png",
+    "after": 711868
+  },
+  {
+    "original": "assets/pull.mp3",
+    "before": 5268,
+    "path": "assets/pull.mp3",
+    "after": 5268
+  },
+  {
+    "original": "assets/swing.mp3",
+    "before": 11537,
+    "path": "assets/swing.mp3",
+    "after": 11537
+  },
+  {
+    "original": "assets/win.mp3",
+    "before": 25121,
+    "path": "assets/win.mp3",
+    "after": 25121
+  },
+  {
+    "original": "source-audio/music-3.5s-f4158c1d7341.wav",
+    "before": 672044,
+    "path": "assets/music-3.5s-f4158c1d7341.mp3",
+    "after": 56885
+  },
+  {
+    "original": "source-audio/music-6.4s-18f810f8aa5d.wav",
+    "before": 1228844,
+    "path": "assets/music-6.4s-18f810f8aa5d.mp3",
+    "after": 103278
+  },
+  {
+    "original": "source-audio/music-6.4s-3abbdcf6ece9.wav",
+    "before": 1228844,
+    "path": "assets/music-6.4s-3abbdcf6ece9.mp3",
+    "after": 103278
+  },
+  {
+    "original": "art/ruyi.png",
+    "before": 2128991,
+    "path": "assets/ruyi.png",
+    "after": 2128991,
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "original": "art/xijie.png",
+    "before": 2152723,
+    "path": "assets/xijie.png",
+    "after": 2152723,
+    "dimensions": [
+      1254,
+      1254
+    ]
+  }
+]

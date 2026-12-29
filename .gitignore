@@ -1,0 +1,10 @@
+/*.html
+*.zip
+*.log
+*.env
+.env.*
+.dy/
+.douyin-interact-bridge-cli/
+node_modules/
+.venv/
+__pycache__/
